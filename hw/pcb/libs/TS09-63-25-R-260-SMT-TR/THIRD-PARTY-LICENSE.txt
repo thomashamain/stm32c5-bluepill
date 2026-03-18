@@ -1,0 +1,30 @@
+Third-Party License Notice
+Part: TS09-63-25-R-260-SMT-TR
+Manufacturer: Same Sky
+
+The CAD files contained in this folder were obtained from SnapMagic Search
+(formerly SnapEDA) for the part TS09-63-25-R-260-SMT-TR.
+
+These files are third-party assets and are not covered by the main license of
+this repository unless explicitly stated otherwise.
+
+Licensing:
+- Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+- SnapMagic Design Exception 1.0
+
+Attribution:
+Source: SnapMagic Search
+Part page: TS09-63-25-R-260-SMT-TR / Same Sky
+
+If an original author is identified by SnapMagic for these files, attribution
+should also be given to that original author where applicable.
+
+Notes:
+- These files may be used as part of a PCB design and that combined design may
+  be distributed under separate terms according to SnapMagic's Design Exception.
+- This notice applies only to the third-party CAD assets in this folder, not to
+  the rest of the project.
+- Users should verify symbols, footprints, and 3D models against the official
+  manufacturer datasheet before manufacturing.
+
+For the full license terms, see SnapMagic Search Terms of Service and FAQ.
